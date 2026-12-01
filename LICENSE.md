@@ -29,6 +29,7 @@ The same goes for sharing only a part, such as one design, one screen or one pic
 
 ## Other things
 
+- Movie and show artwork and album covers seen in the pictures belong to their owners. They aren't part of the project, and this license doesn't cover them.
 - Names such as Samsung, Plex, Jellyfin, Emby and the debrid services belong to their owners. This project isn't connected to them.
 - You are responsible for what you watch and for the accounts, keys, links and servers you connect.
 - If you break these rules, your permission ends. If you put it right within 30 days of noticing or being told, it comes back.

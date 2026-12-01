@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Starry &amp; Midnight Record Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="room" aria-label="Your records">
+  <header id="top">
+    <nav id="tabs" aria-label="Shelves"></nav>
+    <div id="tools">
+      <input id="find" type="search" placeholder="Search" aria-label="Search your music">
+      <select id="sort" aria-label="Sort by"><option value="artist">Sort: Artist</option><option value="name">Sort: A to Z</option><option value="newest">Sort: Newest</option><option value="year">Sort: Year</option></select>
+      <button class="tab" id="playall">Play all</button><button class="tab" id="shuffleall">Shuffle</button><button class="tab" id="add">Add music</button><button class="tab" id="gear" aria-label="Settings">⚙</button>
+    </div>
+  </header>
+  <div id="wall"></div>
+  <div id="strip" aria-label="Go to a letter"></div>
+  <div id="welcome"><img src="icon.png" alt=""><h1>Put a record on</h1><p>Choose the folder your music is in, or drop it here. Your files are only read, never changed.</p><button class="brass" id="first">Choose a music folder</button></div>
+</section>
+<section id="one" aria-label="Record"></section>
+<footer id="bar" aria-label="Now playing">
+  <button id="bargo" aria-label="Open the record player"><span id="bardisc"><span id="barart"></span></span><span class="t"><b id="bartitle"></b><small id="barwho"></small></span></button>
+  <div class="mid"><button id="barprev" aria-label="Previous">⏮</button><button id="barplay" aria-label="Start or stop">▶</button><button id="barnext" aria-label="Next">⏭</button><div id="barline"><i id="barfill"></i></div><span id="bartime"></span></div>
+  <span id="barhint">Drop a record here to play it next</span><label class="v"><span>Volume</span><input id="vol" type="range" min="0" max="1" step="0.01" aria-label="Volume"></label>
+</footer>
+<section id="deck" aria-label="Record player">
+  <div id="scene">
+    <img class="a full" src="img/vy-table.jpg" alt="" draggable="false">
+    <div id="halo"><i></i><i id="beat"></i></div>
+    <div id="rec"><div id="spin"><img id="vinyl" class="a" alt="" draggable="false"><div id="label"><b id="cap"></b></div><i id="adapter"></i><i id="hole"></i></div><img id="sheen" class="a" alt="" draggable="false"></div>
+    <img id="armshadow" class="armpic" src="img/vy-arm-shadow.png" alt="" draggable="false"><div id="arm" class="armpic"><img src="img/vy-arm.png" alt="" draggable="false"><span id="grip" title="Drag to move in the record"></span></div>
+    <span class="mote" style="left:1250px;top:700px"></span><span class="mote" style="left:1400px;top:460px;animation-delay:-2.5s"></span><span class="mote" style="left:1660px;top:520px;animation-delay:-5s"></span><span class="mote" style="left:1010px;top:880px;animation-delay:-1.4s"></span><span class="mote" style="left:300px;top:980px;animation-delay:-3.6s"></span><span class="mote" style="left:1560px;top:300px;animation-delay:-6.4s"></span>
+    <span id="lamp"></span><div id="knob" role="slider" tabindex="0" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" title="Drag up or down for volume"></div><span id="plate"></span><button id="speed" title="Change the speed"></button>
+    <button class="brass a" id="start" style="left:112px;top:932px;width:152px">Start</button><button class="brass a" id="flip" style="left:816px;top:932px;width:152px">Flip</button>
+    <img class="a" src="img/vy-mug.png" alt="" draggable="false" style="left:1706px;top:20px;width:200px">
+    <div id="sleevebox" title="Click to turn the sleeve over"><div id="sleeveturn"><div id="sleeve"><i class="wear"></i></div><div id="back"></div></div></div>
+    <div id="side"><button class="brass" id="prv">Previous</button><button class="brass" id="nxt">Next</button><button class="brass" id="rep">Repeat</button><button class="brass" id="love" aria-label="Favorite">♡</button></div>
+    <div id="sheet"></div><div id="tip" role="status"></div><div class="a full" id="light"></div>
+    <button class="tab" id="shelves">‹ Shelves</button><span id="title"></span>
+  </div>
+</section>
+<aside id="panel" aria-label="Settings"></aside>
+<div id="status" role="status"></div><div id="toast" role="status"></div><div id="dropzone">Drop your music folder here</div>
+<audio id="audio" preload="auto"></audio>
+<script src="app.js"></script>
+</body>
+</html>

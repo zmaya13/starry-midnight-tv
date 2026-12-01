@@ -1,0 +1,8 @@
+{
+  "name": "starry-record-player",
+  "productName": "Starry & Midnight Record Player",
+  "version": "1.2.0",
+  "description": "Plays your own music on a cozy record player",
+  "main": "main.js",
+  "author": "Starry & Midnight"
+}
