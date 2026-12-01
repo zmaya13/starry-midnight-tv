@@ -1,0 +1,9 @@
+{
+  "name": "starry-midnight-tv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A home theater app for Samsung TVs, for Plex, Jellyfin, Emby and Starry & Midnight servers",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "scripts": { "css": "node tools/compat-css.cjs src/tv.src.css app/tv.css", "mock": "node tools/mock-servers.cjs", "test": "node tests/servers-check.cjs" },
+  "devDependencies": { "playwright": "^1.48.0" }
+}

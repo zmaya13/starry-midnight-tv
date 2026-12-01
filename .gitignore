@@ -1,0 +1,11 @@
+dist/
+app/.buildResult/
+app/.sign/
+node_modules/
+*.wgt
+*.p12
+*.pwd
+profiles.xml
+.project
+.tproject
+.settings/
