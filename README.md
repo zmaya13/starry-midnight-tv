@@ -100,6 +100,10 @@ Run the checks with `npm install playwright` and then `node tests/servers-check.
 
 TVs use old browsers, so the app sticks to plain JavaScript from before 2016: no frameworks and no build step.
 
+## Support
+
+The app is free. If you enjoy it, you can leave a tip on **[Ko-fi](https://ko-fi.com/starrymidnightcinema)**. Tips are optional and nothing is locked behind them.
+
 ## Credit
 
 Designed by **Starry & Midnight** ([zmaya13](https://github.com/zmaya13)). If you share the app, a changed version, or any of the designs, please keep this line:
