@@ -4,6 +4,10 @@ A home theater app for **Samsung smart TVs**. It connects to a media server you 
 
 Works with **Plex**, **Jellyfin**, **Emby** and **Starry & Midnight** servers.
 
+I named it after my two boy cats, **Starrynight** and **Midnight**. They're the ones sitting in front of the moon. 🐾
+
+**[☕ Support Starry & Midnight on Ko-fi](https://ko-fi.com/starrymidnightcinema)**
+
 ![Home: tonight's pick in the moon](docs/home.png)
 
 > **Free for personal use.** You may look at the code, change it and share it. You may not sell it or use it for a business, and if you share it or the designs, **please credit Starry & Midnight**. The details are in [LICENSE.md](LICENSE.md). Because of the personal-use rule this is *source-available* rather than open source in the strict sense.
